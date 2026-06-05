@@ -1,0 +1,6 @@
+# Optional: for Windows desktop notifications
+# win10toast
+#
+# The core app only needs Python's built-in tkinter.
+# If you want desktop toast notifications, install:
+#   pip install win10toast
